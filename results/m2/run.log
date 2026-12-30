@@ -1,0 +1,168 @@
+R01 ('media', 'worker') Namespace lockdown 33 18 18 0.1 0.957 0.004 8 10 True 1 5
+R01 ('media', 'worker') TRIM 34 0 0 1.8 0.009 0.002 0 0 False 0 7
+R01 ('media', 'worker') Harden everything 34 0 0 10.1 0.356 0.307 0 0 False 0 113
+R01 ('media', 'worker') Migration 33 36 33 1.3 0.011 0.002 0 0 False 1 1
+R01 ('media', 'worker') No action 35 35 35 0.0 0.0 0.001 0 0 True 1 0
+R01 ('media', 'worker') Fixed playbook 34 9 8 1.4 0.222 0.002 3 3 False 1 4
+R01 ('media', 'worker') Pod deletion 34 35 34 1.9 0.009 0.002 0 0 False 1 1
+R02 ('finance', 'web') Migration 49 49 49 3.0 0.045 0.004 0 0 False 2 1
+R02 ('finance', 'web') Namespace lockdown 49 48 48 0.3 0.919 0.001 8 11 True 2 10
+R02 ('finance', 'web') Pod deletion 49 49 49 1.7 0.031 0.004 0 0 False 2 1
+R02 ('finance', 'web') Fixed playbook 49 0 0 1.9 0.358 0.003 6 6 False 2 7
+R02 ('finance', 'web') Harden everything 49 0 0 8.1 0.266 0.165 0 0 False 0 101
+R02 ('finance', 'web') No action 49 49 49 0.0 0.002 0.003 0 0 True 2 0
+R02 ('finance', 'web') TRIM 49 0 0 2.1 0.041 0.002 0 0 False 0 6
+R03 ('health', 'store') No action 11 11 11 0.0 0.002 0.003 0 0 True 0 0
+R03 ('health', 'store') Migration 11 11 11 1.8 0.044 0.002 0 0 False 0 1
+R03 ('health', 'store') Namespace lockdown 11 0 0 0.1 0.959 0.001 8 10 True 0 6
+R03 ('health', 'store') TRIM 11 0 0 2.1 0.056 0.001 0 0 False 0 2
+R03 ('health', 'store') Harden everything 11 0 0 6.2 0.07 0.087 0 0 False 0 89
+R03 ('health', 'store') Fixed playbook 11 0 0 1.4 0.359 0.001 2 2 False 0 2
+R03 ('health', 'store') Pod deletion 11 11 11 1.9 0.052 0.001 0 0 False 0 1
+R04 ('retail', 'deployer') Harden everything 76 38 38 10.0 0.352 0.234 0 0 False 0 110
+R04 ('retail', 'deployer') Fixed playbook 75 0 0 0.2 0.003 0.001 0 1 False 2 2
+R04 ('retail', 'deployer') TRIM 76 37 37 0.5 0.006 0.002 0 0 False 0 12
+R04 ('retail', 'deployer') Namespace lockdown 76 0 0 0.4 0.939 0.003 8 11 True 2 10
+R04 ('retail', 'deployer') No action 75 75 75 0.0 0.002 0.001 0 0 True 2 0
+R04 ('retail', 'deployer') Migration 77 79 77 4.0 0.206 0.004 0 0 True 2 4
+R04 ('retail', 'deployer') Pod deletion 76 76 76 3.7 0.155 0.007 0 0 True 2 4
+R05 ('media', 'api') TRIM 8 0 0 2.2 0.074 0.003 0 0 False 0 6
+R05 ('media', 'api') Namespace lockdown 8 0 0 0.3 0.974 0.002 9 10 True 2 10
+R05 ('media', 'api') Pod deletion 8 8 8 1.2 0.057 0.001 0 0 False 2 1
+R05 ('media', 'api') No action 8 8 8 0.0 0.0 0.002 0 0 True 2 0
+R05 ('media', 'api') Harden everything 8 0 0 12.9 0.344 0.39 0 0 False 0 105
+R05 ('media', 'api') Migration 8 8 8 2.6 0.072 0.005 0 0 False 2 1
+R05 ('media', 'api') Fixed playbook 8 0 0 1.9 0.628 0.002 7 7 False 2 6
+R06 ('finance', 'worker') Migration 5 5 5 2.3 0.008 0.001 0 0 False 1 1
+R06 ('finance', 'worker') Harden everything 5 0 0 12.1 0.156 0.386 0 0 False 0 103
+R06 ('finance', 'worker') Pod deletion 5 5 5 1.3 0.008 0.001 0 0 False 1 1
+R06 ('finance', 'worker') Namespace lockdown 5 0 0 0.1 0.958 0.002 10 11 True 1 5
+R06 ('finance', 'worker') No action 5 5 5 0.0 0.003 0.002 0 0 True 1 0
+R06 ('finance', 'worker') Fixed playbook 5 0 0 1.8 0.186 0.004 3 3 False 1 3
+R06 ('finance', 'worker') TRIM 5 0 0 1.5 0.002 0.002 0 0 False 0 3
+R07 ('health', 'web') Harden everything 79 0 0 12.2 0.461 0.351 0 0 False 0 117
+R07 ('health', 'web') TRIM 79 0 0 2.5 0.043 0.002 0 0 False 0 9
+R07 ('health', 'web') Fixed playbook 79 8 9 2.0 0.428 0.001 6 6 False 2 7
+R07 ('health', 'web') No action 79 79 79 0.0 0.002 0.001 0 0 True 2 0
+R07 ('health', 'web') Namespace lockdown 79 52 52 0.2 0.974 0.002 9 10 True 2 10
+R07 ('health', 'web') Pod deletion 79 79 79 1.9 0.048 0.002 0 0 False 2 1
+R07 ('health', 'web') Migration 79 79 79 1.9 0.037 0.002 0 0 False 2 1
+R08 ('retail', 'store') Fixed playbook 8 9 8 1.5 0.3 0.003 2 2 False 0 3
+R08 ('retail', 'store') Harden everything 7 0 0 14.1 0.375 0.393 0 0 False 0 113
+R08 ('retail', 'store') No action 10 10 10 0.0 0.002 0.002 0 0 True 0 0
+R08 ('retail', 'store') TRIM 7 0 0 1.3 0.022 0.002 0 0 False 0 1
+R08 ('retail', 'store') Namespace lockdown 8 8 8 0.2 0.955 0.0 9 11 True 0 10
+R08 ('retail', 'store') Migration 9 8 9 1.7 0.045 0.002 0 0 False 0 1
+R08 ('retail', 'store') Pod deletion 7 7 7 1.9 0.047 0.004 0 0 False 0 1
+R09 ('media', 'deployer') Pod deletion 63 63 63 2.9 0.159 0.003 0 0 True 2 4
+R09 ('media', 'deployer') TRIM 63 35 35 4.2 0.18 0.003 0 0 False 0 11
+R09 ('media', 'deployer') No action 64 64 64 0.0 0.004 0.0 0 0 True 2 0
+R09 ('media', 'deployer') Harden everything 64 35 35 12.1 0.367 0.36 0 0 False 0 111
+R09 ('media', 'deployer') Migration 62 64 62 3.9 0.187 0.002 0 0 True 2 4
+R09 ('media', 'deployer') Fixed playbook 64 0 0 0.3 0.0 0.001 0 1 False 2 2
+R09 ('media', 'deployer') Namespace lockdown 62 0 0 0.2 0.967 0.001 9 10 True 2 5
+R10 ('finance', 'api') Pod deletion 9 9 9 2.0 0.075 0.002 0 0 False 1 1
+R10 ('finance', 'api') Harden everything 9 0 0 12.5 0.397 0.354 0 0 False 0 113
+R10 ('finance', 'api') Migration 8 9 8 3.0 0.097 0.003 0 0 False 1 1
+R10 ('finance', 'api') TRIM 8 0 0 2.2 0.083 0.003 0 0 False 0 2
+R10 ('finance', 'api') Namespace lockdown 9 9 9 0.4 0.953 0.002 9 11 True 1 10
+R10 ('finance', 'api') No action 9 9 9 0.0 0.002 0.002 0 0 True 1 0
+R10 ('finance', 'api') Fixed playbook 9 8 9 2.0 0.627 0.001 5 5 False 1 4
+R11 ('health', 'worker') Pod deletion 37 37 37 2.0 0.022 0.002 0 0 False 2 1
+R11 ('health', 'worker') No action 37 37 37 0.0 0.002 0.003 0 0 True 2 0
+R11 ('health', 'worker') Migration 35 44 35 2.2 0.026 0.002 0 0 False 2 1
+R11 ('health', 'worker') Harden everything 36 0 0 11.3 0.387 0.282 0 0 False 0 103
+R11 ('health', 'worker') TRIM 37 0 0 1.4 0.015 0.003 0 0 False 0 7
+R11 ('health', 'worker') Fixed playbook 36 8 9 1.5 0.259 0.002 5 5 False 2 6
+R11 ('health', 'worker') Namespace lockdown 37 10 10 0.4 0.963 0.001 9 10 True 2 10
+R12 ('retail', 'web') TRIM 43 0 0 1.9 0.044 0.001 0 0 False 0 7
+R12 ('retail', 'web') Pod deletion 43 43 43 2.0 0.042 0.001 0 0 False 2 1
+R12 ('retail', 'web') No action 43 43 43 0.0 0.002 0.002 0 0 True 2 0
+R12 ('retail', 'web') Harden everything 43 0 0 11.3 0.319 0.237 0 0 False 0 108
+R12 ('retail', 'web') Fixed playbook 43 0 0 2.2 0.363 0.001 6 6 False 2 7
+R12 ('retail', 'web') Migration 43 43 43 2.2 0.042 0.003 0 0 False 2 1
+R12 ('retail', 'web') Namespace lockdown 43 11 11 0.3 0.944 0.002 8 11 True 2 10
+R13 ('media', 'store') Namespace lockdown 13 0 0 0.4 0.963 0.004 9 10 True 2 10
+R13 ('media', 'store') No action 13 13 13 0.0 0.002 0.002 0 0 True 2 0
+R13 ('media', 'store') Harden everything 13 0 0 13.3 0.387 0.465 0 0 False 0 110
+R13 ('media', 'store') Fixed playbook 13 0 0 2.0 0.433 0.002 6 6 False 2 6
+R13 ('media', 'store') Pod deletion 13 13 13 1.7 0.046 0.002 0 0 False 2 1
+R13 ('media', 'store') TRIM 13 0 0 1.9 0.041 0.002 0 0 False 0 4
+R13 ('media', 'store') Migration 13 13 13 1.8 0.05 0.001 0 0 False 2 1
+R14 ('finance', 'deployer') TRIM 75 36 36 0.6 0.0 0.002 0 0 False 0 13
+R14 ('finance', 'deployer') Migration 75 77 75 4.9 0.223 0.004 0 0 True 2 4
+R14 ('finance', 'deployer') Namespace lockdown 74 0 0 0.4 0.944 0.003 8 11 True 2 11
+R14 ('finance', 'deployer') Pod deletion 75 75 75 4.2 0.202 0.005 0 0 True 2 4
+R14 ('finance', 'deployer') Harden everything 76 38 38 15.4 0.397 0.419 0 0 False 0 107
+R14 ('finance', 'deployer') Fixed playbook 75 0 0 0.3 0.0 0.002 0 1 False 2 2
+R14 ('finance', 'deployer') No action 73 73 73 0.0 0.003 0.003 0 0 True 2 0
+R15 ('health', 'api') TRIM 15 0 0 1.5 0.035 0.003 0 0 False 0 6
+R15 ('health', 'api') Migration 15 15 15 1.8 0.074 0.002 0 0 False 2 1
+R15 ('health', 'api') Namespace lockdown 15 12 12 0.6 0.92 0.002 7 10 True 2 11
+R15 ('health', 'api') Harden everything 15 0 0 8.6 0.259 0.113 0 0 False 0 99
+R15 ('health', 'api') Fixed playbook 15 0 0 2.1 0.604 0.001 7 7 False 2 7
+R15 ('health', 'api') No action 15 15 15 0.0 0.002 0.002 0 0 True 2 0
+R15 ('health', 'api') Pod deletion 15 15 15 2.6 0.063 0.001 0 0 False 2 1
+R16 ('retail', 'worker') Fixed playbook 2 0 0 2.8 0.194 0.004 3 3 False 1 4
+R16 ('retail', 'worker') No action 2 2 2 0.0 0.0 0.002 0 0 True 1 0
+R16 ('retail', 'worker') Pod deletion 2 2 2 1.6 0.017 0.002 0 0 False 1 1
+R16 ('retail', 'worker') TRIM 2 0 0 1.3 0.011 0.001 0 0 False 0 3
+R16 ('retail', 'worker') Harden everything 2 0 0 9.7 0.103 0.225 0 0 False 0 95
+R16 ('retail', 'worker') Namespace lockdown 2 0 0 0.3 0.961 0.002 10 11 True 1 10
+R16 ('retail', 'worker') Migration 2 2 2 1.7 0.017 0.002 0 0 False 1 1
+R17 ('media', 'web') Harden everything 10 0 0 8.5 0.146 0.198 0 0 False 0 93
+R17 ('media', 'web') No action 10 10 10 0.0 0.002 0.001 0 0 True 0 0
+R17 ('media', 'web') Pod deletion 10 10 10 1.2 0.02 0.001 0 0 False 0 1
+R17 ('media', 'web') TRIM 10 0 0 1.7 0.031 0.002 0 0 False 0 2
+R17 ('media', 'web') Migration 10 10 10 1.4 0.02 0.002 0 0 False 0 1
+R17 ('media', 'web') Namespace lockdown 10 0 0 0.1 0.98 0.002 9 10 True 0 5
+R17 ('media', 'web') Fixed playbook 10 0 0 2.4 0.378 0.003 3 3 False 0 3
+R18 ('finance', 'store') TRIM 7 0 0 1.9 0.042 0.002 0 0 False 0 2
+R18 ('finance', 'store') Fixed playbook 9 10 7 2.1 0.366 0.002 6 6 False 0 6
+R18 ('finance', 'store') Harden everything 11 0 0 12.3 0.464 0.378 0 0 False 0 100
+R18 ('finance', 'store') Migration 9 12 9 0.9 0.022 0.002 0 0 False 0 1
+R18 ('finance', 'store') Namespace lockdown 9 7 7 0.3 0.966 0.001 10 11 True 0 10
+R18 ('finance', 'store') No action 11 11 11 0.0 0.0 0.001 0 0 True 0 0
+R18 ('finance', 'store') Pod deletion 11 10 11 1.7 0.045 0.004 0 0 False 0 1
+R19 ('health', 'deployer') Pod deletion 47 47 47 3.7 0.144 0.001 0 0 True 2 4
+R19 ('health', 'deployer') Namespace lockdown 47 0 0 0.4 0.967 0.002 9 10 True 2 11
+R19 ('health', 'deployer') Migration 47 47 47 3.5 0.187 0.002 0 0 True 2 4
+R19 ('health', 'deployer') TRIM 47 35 35 0.5 0.0 0.002 0 0 False 0 7
+R19 ('health', 'deployer') Fixed playbook 47 0 0 0.3 0.004 0.002 0 1 False 2 2
+R19 ('health', 'deployer') No action 47 47 47 0.0 0.0 0.001 0 0 True 2 0
+R19 ('health', 'deployer') Harden everything 47 35 35 8.8 0.007 0.23 0 0 False 0 89
+R20 ('retail', 'api') Fixed playbook 20 9 8 2.3 0.672 0.001 8 8 False 2 5
+R20 ('retail', 'api') No action 21 21 21 0.0 0.002 0.001 0 0 True 2 0
+R20 ('retail', 'api') Namespace lockdown 19 7 7 0.2 0.977 0.002 10 11 True 2 5
+R20 ('retail', 'api') Migration 19 22 19 2.0 0.073 0.002 0 0 False 2 1
+R20 ('retail', 'api') Pod deletion 20 20 20 1.8 0.064 0.002 0 0 False 2 1
+R20 ('retail', 'api') TRIM 19 0 0 2.4 0.086 0.002 0 0 False 0 7
+R20 ('retail', 'api') Harden everything 20 0 0 13.5 0.408 0.409 0 0 False 0 106
+R21 ('media', 'worker') Fixed playbook 29 6 11 2.4 0.224 0.003 3 3 False 1 5
+R21 ('media', 'worker') No action 27 27 27 0.0 0.0 0.005 0 0 True 1 0
+R21 ('media', 'worker') TRIM 27 0 0 2.1 0.028 0.001 0 0 False 0 7
+R21 ('media', 'worker') Migration 27 26 27 1.8 0.007 0.001 0 0 False 1 1
+R21 ('media', 'worker') Harden everything 27 0 0 9.8 0.33 0.152 0 0 False 0 92
+R21 ('media', 'worker') Namespace lockdown 29 22 22 0.3 0.939 0.002 8 10 True 1 10
+R21 ('media', 'worker') Pod deletion 27 27 27 2.1 0.017 0.002 0 0 False 1 1
+R22 ('finance', 'web') Harden everything 0 0 0 11.1 0.223 0.352 0 0 False 0 98
+R22 ('finance', 'web') Migration 0 0 0 2.2 0.037 0.002 0 0 False 0 1
+R22 ('finance', 'web') Fixed playbook 0 0 0 1.9 0.327 0.003 3 3 False 0 4
+R22 ('finance', 'web') Namespace lockdown 0 0 0 0.4 0.961 0.002 9 11 True 0 10
+R22 ('finance', 'web') No action 0 0 0 0.0 0.003 0.002 0 0 True 0 0
+R22 ('finance', 'web') TRIM 0 0 0 2.1 0.044 0.001 0 0 False 0 1
+R22 ('finance', 'web') Pod deletion 0 0 0 2.1 0.041 0.001 0 0 False 0 1
+R23 ('health', 'store') Namespace lockdown 2 0 0 0.3 0.952 0.003 8 10 True 0 10
+R23 ('health', 'store') Pod deletion 2 2 2 1.5 0.041 0.0 0 0 False 0 1
+R23 ('health', 'store') Harden everything 2 0 0 10.1 0.078 0.228 0 0 False 0 94
+R23 ('health', 'store') Fixed playbook 2 0 0 1.6 0.356 0.006 2 2 False 0 3
+R23 ('health', 'store') No action 2 2 2 0.0 0.002 0.002 0 0 True 0 0
+R23 ('health', 'store') Migration 2 2 2 1.4 0.044 0.001 0 0 False 0 1
+R23 ('health', 'store') TRIM 2 0 0 1.7 0.048 0.003 0 0 False 0 2
+R24 ('retail', 'deployer') TRIM 47 35 35 0.7 0.002 0.004 0 0 False 0 7
+R24 ('retail', 'deployer') Migration 47 47 47 4.6 0.205 0.003 0 0 True 2 4
+R24 ('retail', 'deployer') No action 47 47 47 0.0 0.002 0.002 0 0 True 2 0
+R24 ('retail', 'deployer') Pod deletion 47 47 47 3.4 0.177 0.003 0 0 True 2 4
+R24 ('retail', 'deployer') Fixed playbook 47 0 0 0.2 0.002 0.002 0 1 False 2 2
+R24 ('retail', 'deployer') Namespace lockdown 47 0 0 0.2 0.961 0.004 10 11 True 2 5
+R24 ('retail', 'deployer') Harden everything 47 35 35 12.0 0.153 0.339 0 0 False 0 102

@@ -1,0 +1,1093 @@
+{
+ "sim": {
+  "all": {
+   "n": 800,
+   "before": 31.58875,
+   "high": 5.90375,
+   "tenants": 1.97125,
+   "s": {
+    "Pod deletion": {
+     "after": 31.58875,
+     "high": 5.90375,
+     "tenants": 1.97125,
+     "broken": 0,
+     "ops": 1.6,
+     "zero": 0.05625,
+     "zero_nobreak": 0.05625
+    },
+    "Migration": {
+     "after": 31.58875,
+     "high": 5.90375,
+     "tenants": 1.97125,
+     "broken": 0,
+     "ops": 1.6,
+     "zero": 0.05625,
+     "zero_nobreak": 0.05625
+    },
+    "Namespace lockdown": {
+     "after": 8.275,
+     "high": 1.25875,
+     "tenants": 1.135,
+     "broken": 10.5,
+     "ops": 8.49375,
+     "zero": 0.51875,
+     "zero_nobreak": 0
+    },
+    "Fixed playbook": {
+     "after": 3.1275,
+     "high": 0,
+     "tenants": 0.77875,
+     "broken": 3.84,
+     "ops": 4.225,
+     "zero": 0.615,
+     "zero_nobreak": 0
+    },
+    "Harden everything": {
+     "after": 7.285,
+     "high": 2.295,
+     "tenants": 0,
+     "broken": 0,
+     "ops": 106.525,
+     "zero": 0.8,
+     "zero_nobreak": 0.8
+    },
+    "TRIM": {
+     "after": 6.41875,
+     "high": 1.915,
+     "tenants": 0.03875,
+     "broken": 0,
+     "ops": 7.25125,
+     "zero": 0.8,
+     "zero_nobreak": 0.8
+    }
+   }
+  },
+  "workload": {
+   "n": 640,
+   "before": 25.5578125,
+   "high": 4.1828125,
+   "tenants": 1.8765625,
+   "s": {
+    "Pod deletion": {
+     "after": 25.5578125,
+     "high": 4.1828125,
+     "tenants": 1.8765625,
+     "broken": 0,
+     "ops": 1,
+     "zero": 0.0703125,
+     "zero_nobreak": 0.0703125
+    },
+    "Migration": {
+     "after": 25.5578125,
+     "high": 4.1828125,
+     "tenants": 1.8765625,
+     "broken": 0,
+     "ops": 1,
+     "zero": 0.0703125,
+     "zero_nobreak": 0.0703125
+    },
+    "Namespace lockdown": {
+     "after": 10.34375,
+     "high": 1.5734375,
+     "tenants": 1.41875,
+     "broken": 10.5,
+     "ops": 8.49375,
+     "zero": 0.3984375,
+     "zero_nobreak": 0
+    },
+    "Fixed playbook": {
+     "after": 3.909375,
+     "high": 0,
+     "tenants": 0.9734375,
+     "broken": 4.55,
+     "ops": 4.78125,
+     "zero": 0.51875,
+     "zero_nobreak": 0
+    },
+    "Harden everything": {
+     "after": 0,
+     "high": 0,
+     "tenants": 0,
+     "broken": 0,
+     "ops": 106.525,
+     "zero": 1,
+     "zero_nobreak": 1
+    },
+    "TRIM": {
+     "after": 0,
+     "high": 0,
+     "tenants": 0,
+     "broken": 0,
+     "ops": 6.146875,
+     "zero": 1,
+     "zero_nobreak": 1
+    }
+   }
+  },
+  "identity": {
+   "n": 160,
+   "before": 55.7125,
+   "high": 12.7875,
+   "tenants": 2.35,
+   "s": {
+    "Pod deletion": {
+     "after": 55.7125,
+     "high": 12.7875,
+     "tenants": 2.35,
+     "broken": 0,
+     "ops": 4,
+     "zero": 0,
+     "zero_nobreak": 0
+    },
+    "Migration": {
+     "after": 55.7125,
+     "high": 12.7875,
+     "tenants": 2.35,
+     "broken": 0,
+     "ops": 4,
+     "zero": 0,
+     "zero_nobreak": 0
+    },
+    "Namespace lockdown": {
+     "after": 0,
+     "high": 0,
+     "tenants": 0,
+     "broken": 10.5,
+     "ops": 8.49375,
+     "zero": 1,
+     "zero_nobreak": 0
+    },
+    "Fixed playbook": {
+     "after": 0,
+     "high": 0,
+     "tenants": 0,
+     "broken": 1,
+     "ops": 2,
+     "zero": 1,
+     "zero_nobreak": 0
+    },
+    "Harden everything": {
+     "after": 36.425,
+     "high": 11.475,
+     "tenants": 0,
+     "broken": 0,
+     "ops": 106.525,
+     "zero": 0,
+     "zero_nobreak": 0
+    },
+    "TRIM": {
+     "after": 32.09375,
+     "high": 9.575,
+     "tenants": 0.19375,
+     "broken": 0,
+     "ops": 11.66875,
+     "zero": 0,
+     "zero_nobreak": 0
+    }
+   }
+  }
+ },
+ "plan": {
+  "exact_n": 512,
+  "same_after": 512,
+  "same_cost": 512,
+  "ms_med": 3.5390739999456855,
+  "ms_p95": 125.28192399986438,
+  "ms_max": 634.9679859999924,
+  "cand_max": 32,
+  "actions": 1.78125,
+  "actions_id": 4.875,
+  "nact": {
+   "3": 147,
+   "2": 251,
+   "1": 197,
+   "0": 45
+  },
+  "w1": 640,
+  "w10": 640,
+  "zero": 640,
+  "kinds": {
+   "own": 228,
+   "allow-only-dependencies": 768,
+   "harden": 605,
+   "separate": 76,
+   "narrow": 243
+  }
+ },
+ "curve": [
+  1.0,
+  0.22099090928246248,
+  0.03727701752861243,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "curve_id": [
+  1.0,
+  0.8669237745650017,
+  0.8331456669548919,
+  0.81720380373004,
+  0.7742678615075792,
+  0.709370496412794,
+  0.6822343792730223,
+  0.6728005508307221,
+  0.6627284031563362,
+  0.6474117204316476,
+  0.6378684032448851,
+  0.6369462720973441,
+  0.6369462720973441
+ ],
+ "live_n": 24,
+ "live_runs": 168,
+ "live": {
+  "all": {
+   "No action": {
+    "n": 24,
+    "before": 28.875,
+    "after": 28.875,
+    "high_before": 5.375,
+    "high_after": 5.375,
+    "lost_own": 0.00154079861111113,
+    "lost_others": 0.001925885359620294,
+    "lost_ops": 4.208333333333333,
+    "changes": 0,
+    "after_ci": [
+     19.208333333333332,
+     38.791666666666664
+    ],
+    "lost_ci": [
+     0.0011140046296296464,
+     0.0019555362654321193
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 3.2782554626464844e-05,
+    "t_act": 3.230571746826172e-05,
+    "t_plan": 1.1324882507324219e-05,
+    "token": 24,
+    "stale": 31,
+    "touched": 31,
+    "tenants_before": 2.875,
+    "tenants_after": 1.8333333333333333,
+    "zero": 1
+   },
+   "Pod deletion": {
+    "n": 24,
+    "before": 28.75,
+    "after": 28.75,
+    "high_before": 5.375,
+    "high_after": 5.375,
+    "lost_own": 0.06594810956790124,
+    "lost_others": 0.002191150967506388,
+    "lost_ops": 43.083333333333336,
+    "changes": 1.625,
+    "after_ci": [
+     18.958333333333332,
+     38.75
+    ],
+    "lost_ci": [
+     0.04501109182098766,
+     0.08823784722222223
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 1.931702971458435,
+    "t_act": 0.18116497993469238,
+    "t_plan": 2.7418136596679688e-05,
+    "token": 5,
+    "stale": 31,
+    "touched": 31,
+    "tenants_before": 2.8333333333333335,
+    "tenants_after": 1.7083333333333333,
+    "zero": 1
+   },
+   "Migration": {
+    "n": 24,
+    "before": 28.541666666666668,
+    "after": 29.5,
+    "high_before": 5.375,
+    "high_after": 5.375,
+    "lost_own": 0.07429108796296297,
+    "lost_others": 0.0022758648229280845,
+    "lost_ops": 48.25,
+    "changes": 1.625,
+    "after_ci": [
+     19.458333333333332,
+     39.666666666666664
+    ],
+    "lost_ci": [
+     0.0480637538580247,
+     0.1023220486111111
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 2.0548840761184692,
+    "t_act": 0.010566115379333496,
+    "t_plan": 3.409385681152344e-05,
+    "token": 5,
+    "stale": 31,
+    "touched": 31,
+    "tenants_before": 2.7083333333333335,
+    "tenants_after": 1.8333333333333333,
+    "zero": 1
+   },
+   "Namespace lockdown": {
+    "n": 24,
+    "before": 28.625,
+    "after": 8.5,
+    "high_before": 5.375,
+    "high_after": 1.125,
+    "lost_own": 0.9562813464506172,
+    "lost_others": 0.0020485350492880686,
+    "lost_ops": 567.5416666666666,
+    "changes": 8.708333333333334,
+    "after_ci": [
+     3.5833333333333335,
+     14.625
+    ],
+    "lost_ci": [
+     0.9499131944444444,
+     0.9621648341049382
+    ],
+    "dead": 8.791666666666666,
+    "dead_runs": 24,
+    "release_broken": 24,
+    "t_ready": 0.3171517848968506,
+    "t_act": 0.28701531887054443,
+    "t_plan": 7.49826431274414e-05,
+    "token": 24,
+    "stale": 31,
+    "touched": 31,
+    "tenants_before": 2.8333333333333335,
+    "tenants_after": 1.2083333333333333,
+    "zero": 13
+   },
+   "Fixed playbook": {
+    "n": 24,
+    "before": 28.75,
+    "after": 2.7916666666666665,
+    "high_before": 5.375,
+    "high_after": 0,
+    "lost_own": 0.3037398726851852,
+    "lost_others": 0.0021948589813800684,
+    "lost_ops": 181.91666666666666,
+    "changes": 4.25,
+    "after_ci": [
+     1.25,
+     4.5
+    ],
+    "lost_ci": [
+     0.2240596064814815,
+     0.38819203317901235
+    ],
+    "dead": 3.5833333333333335,
+    "dead_runs": 19,
+    "release_broken": 5,
+    "t_ready": 1.912284255027771,
+    "t_act": 0.1567530632019043,
+    "t_plan": 0.00024271011352539062,
+    "token": 0,
+    "stale": 31,
+    "touched": 31,
+    "tenants_before": 2.875,
+    "tenants_after": 0.75,
+    "zero": 16
+   },
+   "Harden everything": {
+    "n": 24,
+    "before": 28.791666666666668,
+    "after": 7.541666666666667,
+    "high_before": 5.375,
+    "high_after": 2.375,
+    "lost_own": 0.283545524691358,
+    "lost_others": 0.29391942771084334,
+    "lost_ops": 669.25,
+    "changes": 102.95833333333333,
+    "after_ci": [
+     1.5833333333333333,
+     13.625
+    ],
+    "lost_ci": [
+     0.22877604166666668,
+     0.336352237654321
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 11.318432927131653,
+    "t_act": 4.136952757835388,
+    "t_plan": 0.0013151168823242188,
+    "token": 0,
+    "stale": 0,
+    "touched": 31,
+    "tenants_before": 2.8333333333333335,
+    "tenants_after": 0,
+    "zero": 19
+   },
+   "TRIM": {
+    "n": 24,
+    "before": 28.5,
+    "after": 7.416666666666667,
+    "high_before": 5.375,
+    "high_after": 2.0416666666666665,
+    "lost_own": 0.03918788580246914,
+    "lost_others": 0.0021432320189850307,
+    "lost_ops": 26.416666666666668,
+    "changes": 5.583333333333333,
+    "after_ci": [
+     1.5416666666666667,
+     13.375
+    ],
+    "lost_ci": [
+     0.025776427469135808,
+     0.05635368441358024
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 1.8437409400939941,
+    "t_act": 0.18436741828918457,
+    "t_plan": 0.008079171180725098,
+    "token": 0,
+    "stale": 0,
+    "touched": 31,
+    "tenants_before": 2.7916666666666665,
+    "tenants_after": 0.20833333333333334,
+    "zero": 19
+   }
+  },
+  "workload": {
+   "No action": {
+    "n": 19,
+    "before": 20.36842105263158,
+    "after": 20.36842105263158,
+    "high_before": 2.8421052631578947,
+    "high_after": 2.8421052631578947,
+    "lost_own": 0.0014223927875243881,
+    "lost_others": 0.002024125208969844,
+    "lost_ops": 4.315789473684211,
+    "changes": 0,
+    "after_ci": [
+     12.052631578947368,
+     30.05263157894737
+    ],
+    "lost_ci": [
+     0.0009807504873294496,
+     0.0018488060428850182
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 3.0994415283203125e-05,
+    "t_act": 3.0517578125e-05,
+    "t_plan": 1.1444091796875e-05,
+    "token": 19,
+    "stale": 21,
+    "touched": 21,
+    "tenants_before": 2.6842105263157894,
+    "tenants_after": 1.6842105263157894,
+    "zero": 1
+   },
+   "Pod deletion": {
+    "n": 19,
+    "before": 20.105263157894736,
+    "after": 20.105263157894736,
+    "high_before": 2.8421052631578947,
+    "high_after": 2.8421052631578947,
+    "lost_own": 0.039275706627680325,
+    "lost_others": 0.0017657952383697449,
+    "lost_ops": 26.157894736842106,
+    "changes": 1,
+    "after_ci": [
+     11.736842105263158,
+     29.94736842105263
+    ],
+    "lost_ci": [
+     0.030698708576998062,
+     0.04778569688109163
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 1.8764901161193848,
+    "t_act": 0.1728503704071045,
+    "t_plan": 2.7179718017578125e-05,
+    "token": 0,
+    "stale": 21,
+    "touched": 21,
+    "tenants_before": 2.5789473684210527,
+    "tenants_after": 1.5263157894736843,
+    "zero": 1
+   },
+   "Migration": {
+    "n": 19,
+    "before": 19.842105263157894,
+    "after": 20.736842105263158,
+    "high_before": 2.8421052631578947,
+    "high_after": 2.8421052631578947,
+    "lost_own": 0.040765107212475636,
+    "lost_others": 0.002094742606790808,
+    "lost_ops": 27.63157894736842,
+    "changes": 1,
+    "after_ci": [
+     12.263157894736842,
+     30.57894736842105
+    ],
+    "lost_ci": [
+     0.030193104288499025,
+     0.0518640350877193
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 1.7970867156982422,
+    "t_act": 0.00924539566040039,
+    "t_plan": 3.3855438232421875e-05,
+    "token": 0,
+    "stale": 21,
+    "touched": 21,
+    "tenants_before": 2.473684210526316,
+    "tenants_after": 1.6842105263157894,
+    "zero": 1
+   },
+   "Namespace lockdown": {
+    "n": 19,
+    "before": 20.05263157894737,
+    "after": 10.736842105263158,
+    "high_before": 2.8421052631578947,
+    "high_after": 1.4210526315789473,
+    "lost_own": 0.9565088937621833,
+    "lost_others": 0.0019308093618493178,
+    "lost_ops": 565.0526315789474,
+    "changes": 8.789473684210526,
+    "after_ci": [
+     4.7368421052631575,
+     18.105263157894736
+    ],
+    "lost_ci": [
+     0.9488821881091618,
+     0.9634228801169591
+    ],
+    "dead": 8.789473684210526,
+    "dead_runs": 19,
+    "release_broken": 19,
+    "t_ready": 0.30432987213134766,
+    "t_act": 0.282989501953125,
+    "t_plan": 7.176399230957031e-05,
+    "token": 19,
+    "stale": 21,
+    "touched": 21,
+    "tenants_before": 2.5789473684210527,
+    "tenants_after": 1.5263157894736843,
+    "zero": 8
+   },
+   "Fixed playbook": {
+    "n": 19,
+    "before": 20.105263157894736,
+    "after": 3.526315789473684,
+    "high_before": 2.8421052631578947,
+    "high_after": 0,
+    "lost_own": 0.38322977582846,
+    "lost_others": 0.0023393814492419507,
+    "lost_ops": 228.78947368421052,
+    "changes": 4.842105263157895,
+    "after_ci": [
+     1.6842105263157894,
+     5.526315789473684
+    ],
+    "lost_ci": [
+     0.31886574074074076,
+     0.4515929580896686
+    ],
+    "dead": 4.526315789473684,
+    "dead_runs": 19,
+    "release_broken": 0,
+    "t_ready": 1.9861650466918945,
+    "t_act": 0.12724590301513672,
+    "t_plan": 0.0002353191375732422,
+    "token": 0,
+    "stale": 21,
+    "touched": 21,
+    "tenants_before": 2.6315789473684212,
+    "tenants_after": 0.9473684210526315,
+    "zero": 11
+   },
+   "Harden everything": {
+    "n": 19,
+    "before": 20.05263157894737,
+    "after": 0,
+    "high_before": 2.8421052631578947,
+    "high_after": 0,
+    "lost_own": 0.29102400097465886,
+    "lost_others": 0.2880065717415115,
+    "lost_ops": 663.0526315789474,
+    "changes": 102.73684210526316,
+    "after_ci": [
+     0,
+     0
+    ],
+    "lost_ci": [
+     0.23221856725146198,
+     0.34565972222222224
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 11.313477516174316,
+    "t_act": 4.062920570373535,
+    "t_plan": 0.0012302398681640625,
+    "token": 0,
+    "stale": 0,
+    "touched": 21,
+    "tenants_before": 2.5789473684210527,
+    "tenants_after": 0,
+    "zero": 19
+   },
+   "TRIM": {
+    "n": 19,
+    "before": 19.789473684210527,
+    "after": 0,
+    "high_before": 2.8421052631578947,
+    "high_after": 0,
+    "lost_own": 0.03963511208576999,
+    "lost_others": 0.0020875367498702953,
+    "lost_ops": 26.94736842105263,
+    "changes": 4.421052631578948,
+    "after_ci": [
+     0,
+     0
+    ],
+    "lost_ci": [
+     0.029401193957115018,
+     0.05013706140350878
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 1.8661224842071533,
+    "t_act": 0.14373564720153809,
+    "t_plan": 0.006243705749511719,
+    "token": 0,
+    "stale": 0,
+    "touched": 21,
+    "tenants_before": 2.526315789473684,
+    "tenants_after": 0,
+    "zero": 19
+   }
+  },
+  "identity": {
+   "No action": {
+    "n": 5,
+    "before": 61.2,
+    "after": 61.2,
+    "high_before": 15,
+    "high_after": 15,
+    "lost_own": 0.0019907407407407486,
+    "lost_others": 0.0015525739320920052,
+    "lost_ops": 3.8,
+    "changes": 0,
+    "after_ci": [
+     50.4,
+     72
+    ],
+    "lost_ci": [
+     0.0009375000000000133,
+     0.0031250000000000444
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 4.029273986816406e-05,
+    "t_act": 4.00543212890625e-05,
+    "t_plan": 1.0013580322265625e-05,
+    "token": 5,
+    "stale": 10,
+    "touched": 10,
+    "tenants_before": 3.6,
+    "tenants_after": 2.4,
+    "zero": 0
+   },
+   "Pod deletion": {
+    "n": 5,
+    "before": 61.6,
+    "after": 61.6,
+    "high_before": 15,
+    "high_after": 15,
+    "lost_own": 0.1673032407407407,
+    "lost_others": 0.003807502738225632,
+    "lost_ops": 107.4,
+    "changes": 4,
+    "after_ci": [
+     50.2,
+     73
+    ],
+    "lost_ci": [
+     0.15150462962962963,
+     0.18513888888888888
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 3.6685712337493896,
+    "t_act": 1.543377161026001,
+    "t_plan": 2.765655517578125e-05,
+    "token": 5,
+    "stale": 10,
+    "touched": 10,
+    "tenants_before": 3.8,
+    "tenants_after": 2.4,
+    "zero": 0
+   },
+   "Migration": {
+    "n": 5,
+    "before": 61.6,
+    "after": 62.8,
+    "high_before": 15,
+    "high_after": 15,
+    "lost_own": 0.2016898148148148,
+    "lost_others": 0.0029641292442497357,
+    "lost_ops": 126.6,
+    "changes": 4,
+    "after_ci": [
+     50.4,
+     75.2
+    ],
+    "lost_ci": [
+     0.1905671296296296,
+     0.213125
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 3.9983952045440674,
+    "t_act": 0.10240006446838379,
+    "t_plan": 4.506111145019531e-05,
+    "token": 5,
+    "stale": 10,
+    "touched": 10,
+    "tenants_before": 3.6,
+    "tenants_after": 2.4,
+    "zero": 0
+   },
+   "Namespace lockdown": {
+    "n": 5,
+    "before": 61.2,
+    "after": 0,
+    "high_before": 15,
+    "high_after": 0,
+    "lost_own": 0.9554166666666667,
+    "lost_others": 0.0024958926615553214,
+    "lost_ops": 577.0,
+    "changes": 8.4,
+    "after_ci": [
+     0,
+     0
+    ],
+    "lost_ci": [
+     0.9453125,
+     0.9655208333333334
+    ],
+    "dead": 8.8,
+    "dead_runs": 5,
+    "release_broken": 5,
+    "t_ready": 0.384105920791626,
+    "t_act": 0.36026668548583984,
+    "t_plan": 7.605552673339844e-05,
+    "token": 5,
+    "stale": 10,
+    "touched": 10,
+    "tenants_before": 3.8,
+    "tenants_after": 0,
+    "zero": 5
+   },
+   "Fixed playbook": {
+    "n": 5,
+    "before": 61.6,
+    "after": 0,
+    "high_before": 15,
+    "high_after": 0,
+    "lost_own": 0.001678240740740744,
+    "lost_others": 0.0016456736035049158,
+    "lost_ops": 3.8,
+    "changes": 2,
+    "after_ci": [
+     0,
+     0
+    ],
+    "lost_ci": [
+     0.00031250000000000445,
+     0.002962962962962923
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 5,
+    "t_ready": 0.2504386901855469,
+    "t_act": 0.23450279235839844,
+    "t_plan": 0.00024890899658203125,
+    "token": 0,
+    "stale": 10,
+    "touched": 10,
+    "tenants_before": 3.8,
+    "tenants_after": 0,
+    "zero": 5
+   },
+   "Harden everything": {
+    "n": 5,
+    "before": 62,
+    "after": 36.2,
+    "high_before": 15,
+    "high_after": 11.4,
+    "lost_own": 0.2551273148148148,
+    "lost_others": 0.31638828039430444,
+    "lost_ops": 692.8,
+    "changes": 103.8,
+    "after_ci": [
+     35,
+     37.4
+    ],
+    "lost_ci": [
+     0.10840277777777778,
+     0.37572916666666667
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 12.036280155181885,
+    "t_act": 4.2523133754730225,
+    "t_plan": 0.0013680458068847656,
+    "token": 0,
+    "stale": 0,
+    "touched": 10,
+    "tenants_before": 3.8,
+    "tenants_after": 0,
+    "zero": 0
+   },
+   "TRIM": {
+    "n": 5,
+    "before": 61.6,
+    "after": 35.6,
+    "high_before": 15,
+    "high_after": 9.8,
+    "lost_own": 0.03748842592592592,
+    "lost_others": 0.0023548740416210246,
+    "lost_ops": 24.4,
+    "changes": 10,
+    "after_ci": [
+     35,
+     36.4
+    ],
+    "lost_ci": [
+     0.00031250000000000445,
+     0.10902777777777775
+    ],
+    "dead": 0,
+    "dead_runs": 0,
+    "release_broken": 0,
+    "t_ready": 0.5603957176208496,
+    "t_act": 0.5439157485961914,
+    "t_plan": 0.20178699493408203,
+    "token": 0,
+    "stale": 0,
+    "touched": 10,
+    "tenants_before": 3.8,
+    "tenants_after": 1,
+    "zero": 0
+   }
+  }
+ },
+ "agree": {
+  "model_ref": 168,
+  "pred": 148,
+  "n": 168,
+  "diff": [
+   [
+    "R01",
+    "Migration",
+    36,
+    33
+   ],
+   [
+    "R01",
+    "Fixed playbook",
+    9,
+    8
+   ],
+   [
+    "R01",
+    "Pod deletion",
+    35,
+    34
+   ],
+   [
+    "R04",
+    "Migration",
+    79,
+    77
+   ],
+   [
+    "R07",
+    "Fixed playbook",
+    8,
+    9
+   ],
+   [
+    "R08",
+    "Fixed playbook",
+    9,
+    8
+   ],
+   [
+    "R08",
+    "Migration",
+    8,
+    9
+   ],
+   [
+    "R09",
+    "Migration",
+    64,
+    62
+   ],
+   [
+    "R10",
+    "Migration",
+    9,
+    8
+   ],
+   [
+    "R10",
+    "Fixed playbook",
+    8,
+    9
+   ],
+   [
+    "R11",
+    "Migration",
+    44,
+    35
+   ],
+   [
+    "R11",
+    "Fixed playbook",
+    8,
+    9
+   ]
+  ]
+ },
+ "sign": {
+  "Pod deletion": {
+   "after": [
+    23,
+    0,
+    2.384185791015625e-07
+   ],
+   "lost_own": [
+    12,
+    11,
+    1
+   ],
+   "lost_others": [
+    8,
+    13,
+    0.38331031799316406
+   ],
+   "changes": [
+    0,
+    22,
+    4.76837158203125e-07
+   ]
+  },
+  "Migration": {
+   "after": [
+    23,
+    0,
+    2.384185791015625e-07
+   ],
+   "lost_own": [
+    14,
+    10,
+    0.5412561893463135
+   ],
+   "lost_others": [
+    9,
+    10,
+    1
+   ],
+   "changes": [
+    0,
+    22,
+    4.76837158203125e-07
+   ]
+  },
+  "Namespace lockdown": {
+   "after": [
+    11,
+    5,
+    0.210113525390625
+   ],
+   "lost_own": [
+    24,
+    0,
+    1.1920928955078125e-07
+   ],
+   "lost_others": [
+    8,
+    11,
+    0.6476058959960938
+   ],
+   "changes": [
+    18,
+    6,
+    0.022655844688415527
+   ]
+  },
+  "Fixed playbook": {
+   "after": [
+    8,
+    5,
+    0.5810546875
+   ],
+   "lost_own": [
+    20,
+    2,
+    0.00012111663818359375
+   ],
+   "lost_others": [
+    10,
+    11,
+    1
+   ],
+   "changes": [
+    10,
+    10,
+    1
+   ]
+  },
+  "Harden everything": {
+   "after": [
+    2,
+    0,
+    0.5
+   ],
+   "lost_own": [
+    24,
+    0,
+    1.1920928955078125e-07
+   ],
+   "lost_others": [
+    24,
+    0,
+    1.1920928955078125e-07
+   ],
+   "changes": [
+    24,
+    0,
+    1.1920928955078125e-07
+   ]
+  }
+ }
+}

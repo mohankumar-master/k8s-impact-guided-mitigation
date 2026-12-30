@@ -1,0 +1,10 @@
+{
+ "complete": 12,
+ "kept": 12,
+ "zero": 12,
+ "omitted": 12,
+ "omitted_kept": 9,
+ "rolled": 15,
+ "restored": 15,
+ "text": "The complete pipeline was run in Jenkins for 12 further workload incidents. All 12 plans passed the verification and left no avoidable impact. The stages took 0.1 s (plan), 1.9 s (apply), and 19 s (verify), including the start of the measurement and all access reviews. In a second set of 12 incidents, one real dependency was hidden from the planner. Nine plans still passed and broke nothing: either the plan did not need a new network policy, or an existing policy still allowed the hidden call, since Kubernetes policies add up. In the other three the service failed and the plan was rolled back. To test the rollback more strictly, a third set of 12 incidents used tenants without any network policy, where every hidden dependency is cut. The verification found the failure in all 12 runs. Over both sets, all 15 rollbacks restored every dependency, in a median of 15 s including the check. After a rollback the avoidable impact is back as well, so the operator has to complete the contract and run the pipeline again; the report names the failed dependency."
+}
